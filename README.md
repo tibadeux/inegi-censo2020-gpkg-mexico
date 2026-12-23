@@ -1,4 +1,3 @@
-# inegi-censo2020-gpkg-mexico
 # Censo 2020 de México en GeoPackage (INEGI + Python)
 
 Pipeline en Python que descarga automáticamente desde los servidores oficiales del **INEGI** los microdatos urbanos del **Censo de Población y Vivienda 2020 (RESAGEBURB)** y el **Marco Geoestadístico Nacional 2020**, limpia las 222 variables censales, reproyecta las geometrías a `EPSG:6372` y construye un único archivo **`mexico_censo2020.gpkg`** listo para abrir en QGIS, ArcGIS Pro o GeoPandas.
